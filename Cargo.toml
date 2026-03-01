@@ -1,0 +1,24 @@
+[package]
+name = "agint"
+version = "0.1.0"
+edition = "2021"
+description = "Linter for AI agent instruction files"
+license = "MIT"
+keywords = ["ai", "agents", "lint", "claude", "cursor"]
+categories = ["command-line-utilities", "development-tools"]
+repository = "https://github.com/itsdandanlai/agint"
+readme = "README.md"
+
+[[bin]]
+name = "agint"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+glob = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", features = ["json", "blocking"] }
+colored = "2"
+textwrap = "0.16"
+toml = "0.8"
